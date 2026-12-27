@@ -1,0 +1,33 @@
+{
+ "n": 5029,
+ "name": "Editorial Illustration Curator",
+ "function": "editorial illustration curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#64dfdf",
+ "layout": "strip",
+ "port": 50290,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (editorial illustrations)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 24 h64 v72 H28 Z M28 52 q18-16 32 0 q14 14 32 0 M40 78 h40\" fill=\"none\" stroke=\"#64dfdf\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"38\" r=\"7\" fill=\"#64dfdf\"/></svg>"
+}
