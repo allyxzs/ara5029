@@ -1,0 +1,10 @@
+name: ara5029
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Editorial Illustration Curator — editorial illustration curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5029, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5029:
+    main: src/main.cr
